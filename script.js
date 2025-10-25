@@ -86,6 +86,8 @@ add.addEventListener("click",function () {
 
   document.getElementById("name").value = "";
   document.getElementById("phone").value = "";
+  document.getElementById("photo").value = "";
+
 
 
 });
